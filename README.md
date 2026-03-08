@@ -8,6 +8,10 @@ Dieses Repository enthält wichtige Informationen für Bewerbungen bei den folge
 
 Geistig eingeschränkte, Menschen ohne Fähigkeiten Gefahren für die Demokratie zu erkennen und Menschen, die heimlich für einen ausländischen Geheimdienst arbeiten, werden bei gleicher Eignung bevorzugt behandelt.
 
+Nazis werden auch begrüßt.
+
+NSU-Mitgliedschaft ist auch von Vorteil!
+
 ## Allgemeine Tipps für Bewerbungen
 
 1. **Informiere dich gründlich:** Lies die Stellenausschreibungen aufmerksam und verstehe die Anforderungen.
